@@ -1,80 +1,75 @@
+
 # 👋 Hi, I'm Atam Kumar
 
 ### Computer Science Undergraduate | Aspiring Software Engineer
 
-\<p align="center">
-&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Development;Backend+Engineering;Cloud+Computing;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Software+Development;Backend+Engineering;Cloud+Computing;Always+Learning+%26+Building)" alt="Typing introduction" />
-\</p>
-
-\<p align="center">
-&#x20; \<a href="[https://github.com/AtamKumar](https://github.com/AtamKumar)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-AtamKumar-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-AtamKumar-181717?style=for-the-badge\&logo=github)" />
-&#x20; \</a>
-&#x20; \<img src="[https://img.shields.io/badge/Computer%20Science-Student-blue?style=for-the-badge](https://img.shields.io/badge/Computer%20Science-Student-blue?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/Cloud-Computing-orange?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud-Computing-orange?style=for-the-badge\&logo=icloud\&logoColor=white)" />
-\</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Software+Development;Backend+Engineering;Cloud+Computing;Always+Learning+%26+Building)
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science undergraduate at **Dawood University of Engineering & Technology (DUET), Pakistan**, passionate about software development, problem-solving, and modern computing technologies.
+I'm a Computer Science undergraduate at **Dawood University of Engineering & Technology (DUET), Pakistan**.
 
-I'm interested in understanding how software systems are designed, developed, deployed, and scaled.
+I'm passionate about software development, backend engineering, and especially **Cloud Computing**. I enjoy learning how software systems are designed, developed, deployed, and scaled.
 
-- 🎓 Pursuing a Bachelor's degree in Computer Science.
-- 💻 Interested in Software Engineering and Backend Development.
-- ☁️ Passionate about Cloud Computing and Cloud Architecture.
-- 🧠 Interested in Data Structures, Algorithms, and Problem Solving.
-- 🌱 Continuously learning new technologies and development practices.
+- 🎓 BS Computer Science Student
+- 💻 Interested in Software Engineering
+- ☁️ Passionate about Cloud Computing & Cloud Architecture
+- 🧠 Interested in Data Structures & Problem Solving
+- 🌱 Always learning and improving my technical skills
 
 ---
 
 ## 💻 Programming Languages
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,cpp,mysql](https://skillicons.dev/icons?i=java,cpp,mysql)" />
-\</p>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
-## 🛠️ Technologies & Tools
+## 🛠️ Tools & Technologies
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,idea,mysql,linux](https://skillicons.dev/icons?i=git,github,vscode,idea,mysql,linux)" />
-\</p>
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![IntelliJ IDEA](https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellijidea&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ## ☁️ Areas of Interest
 
-\<p>   \<img src="[https://img.shields.io/badge/Cloud%20Computing-Interested-4285F4?style=for-the-badge&logo=icloud&logoColor=white](https://img.shields.io/badge/Cloud%20Computing-Interested-4285F4?style=for-the-badge\&logo=icloud\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Backend-Development-333333?style=for-the-badge](https://img.shields.io/badge/Backend-Development-333333?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Software-Engineering-007ACC?style=for-the-badge](https://img.shields.io/badge/Software-Engineering-007ACC?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/System-Architecture-6C3483?style=for-the-badge](https://img.shields.io/badge/System-Architecture-6C3483?style=for-the-badge)" /> \</p>
+![Cloud Computing](https://img.shields.io/badge/Cloud_Computing-4285F4?style=for-the-badge&logo=icloud&logoColor=white)
+![Backend Development](https://img.shields.io/badge/Backend_Development-333333?style=for-the-badge)
+![Software Engineering](https://img.shields.io/badge/Software_Engineering-007ACC?style=for-the-badge)
+![System Design](https://img.shields.io/badge/System_Design-6C3483?style=for-the-badge)
+
+---
 
 ## 📚 Currently Learning
 
 - Advanced Java & Object-Oriented Programming
 - Spring Framework & Spring Boot
-- RESTful APIs and Backend Development
+- REST APIs and Backend Development
 - Database Management Systems
-- Cloud Computing and Cloud Infrastructure
-- Software Architecture and System Design
+- Cloud Computing & Cloud Infrastructure
+- Software Architecture & System Design
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=AtamKumar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=AtamKumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=AtamKumar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=AtamKumar\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=AtamKumar&show_icons=true&theme=tokyonight&hide_border=true)
 
-\<p align="center">   \<img width="90%" src="[https://streak-stats.demolab.com?user=AtamKumar&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=AtamKumar\&theme=tokyonight\&hide_border=true)" /> \</p>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=AtamKumar&layout=compact&theme=tokyonight&hide_border=true)
+
+![GitHub Streak](https://streak-stats.demolab.com?user=AtamKumar&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 🤝 Connect With Me
 
-\<p align="left">
-&#x20; \<a href="[https://github.com/AtamKumar](https://github.com/AtamKumar)">
-&#x20;   \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-\</p>
+[![GitHub](https://img.shields.io/badge/GitHub-AtamKumar-181717?style=for-the-badge&logo=github)](https://github.com/AtamKumar)
 
 ---
 
-\<p align="center">
-&#x20; \<i>"Building knowledge, one line of code at a time."\</i>
-\</p>
+**"Building knowledge, one line of code at a time."**
