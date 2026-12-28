@@ -1,5 +1,5 @@
 
-# 👋 Hi, I'm Atam Kumar
+#  Hi, I'm Atam Kumar
 
 ### Computer Science Undergraduate | Aspiring Software Engineer
 
